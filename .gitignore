@@ -1,0 +1,15 @@
+# Local user sticky-note data (never commit personal todos)
+notes.json
+notes.json.tmp
+notes.json.corrupt.*
+dist/notes.json
+
+# Temporary verification / build folders
+verify_*/
+*.tmp
+*.log
+*.user
+*.suo
+.vs/
+bin/
+obj/
